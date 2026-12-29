@@ -1,4 +1,4 @@
-FROM docker.io/denoland/deno:alpine-2.9.9
+FROM docker.io/denoland/deno:alpine-2.9.10
 
 RUN apk add --no-cache tini
 
